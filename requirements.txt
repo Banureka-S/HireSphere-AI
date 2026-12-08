@@ -1,0 +1,9 @@
+streamlit
+mysql-connector-python
+pandas
+numpy
+PyPDF2
+reportlab
+Pillow
+nltk
+scikit-learn
